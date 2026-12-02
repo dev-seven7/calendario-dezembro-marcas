@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dezembro das marcas · calendário</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;800&family=Baskervville:ital@0;1&family=Geist:wght@400;600;800&family=Italiana&family=Montserrat:wght@400;600;800&family=Permanent+Marker&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111;--paper:#F4F2EE;--rule:#DDD8D0;--mute:#6E675E;--maxw:1100px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font:15.5px/1.6 'Geist',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%}a{color:inherit}
+.wrap{max-width:var(--maxw);margin:0 auto;padding-inline:16px}
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:#000;border-bottom:1px solid #222}
+.nav .wrap{display:flex;gap:6px;overflow-x:auto;height:52px;align-items:center;scrollbar-width:none}
+.nav a{flex:none;text-decoration:none;color:#ddd;font:600 13px 'Geist',sans-serif;padding:7px 14px;border:1px solid #333;border-radius:999px}
+.nav a:hover{border-color:#fff;color:#fff}
+/* capa */
+.cover{background:#000;color:#F7F7F7}
+.cover .wrap{padding-block:64px 56px}
+.logos{display:flex;align-items:center;gap:clamp(20px,5vw,48px);flex-wrap:wrap;margin-bottom:40px}
+.logos img{height:clamp(64px,10vw,96px);width:auto}.logos img.ogr{height:clamp(30px,5vw,48px)}
+.eyebrow{font:600 12px 'Geist',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#9a948c}
+.cover h1{font:400 clamp(46px,9vw,104px)/.95 'Baskervville',serif;letter-spacing:-.02em;margin:14px 0 18px}
+.cover h1 i{color:#bdb6ab}
+.cover p{max-width:60ch;color:#cfc9c0;margin:0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin-top:36px}
+.facts div{border:1px solid #2a2a2a;border-radius:14px;padding:14px 16px;font-size:14px;color:#cfc9c0}
+.facts b{display:block;font:400 30px/1.1 'Baskervville',serif;color:#fff}
+/* genérico */
+.sec{padding-block:48px 8px}
+.sec h2{margin:0 0 6px;line-height:1.05}
+.sub{margin:0 0 20px;opacity:.75;font-size:14.5px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.todo{border:2px dashed currentColor;border-radius:14px;padding:18px 20px;opacity:.85}
+.todo .k{font:800 11px 'Geist',sans-serif;letter-spacing:.14em;text-transform:uppercase;opacity:.75}
+.todo p{margin:6px 0 0;opacity:.8}
+.arc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
+.card{border-radius:14px;padding:18px 20px}
+.card h4{margin:0 0 4px;line-height:1.15}
+.card .when{font:800 11.5px 'Geist',sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.card ul{margin:8px 0 0;padding-left:18px}.card li{margin:3px 0}
+.tl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:10px}
+.tl .it{display:grid;grid-template-columns:112px 1fr;gap:12px;border-radius:12px;padding:12px 16px;align-items:baseline}
+.tl .dt{font-weight:800}
+@media (max-width:520px){.tl .it{grid-template-columns:1fr;gap:2px}}
+.refs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px}
+.refs div{aspect-ratio:4/5;border:2px dashed currentColor;border-radius:12px;display:grid;place-items:center;text-align:center;font-size:13px;opacity:.6;padding:10px}
+.brandhead{padding-block:64px 48px;position:relative;overflow:hidden}
+.brandhead .tag{font:800 12px 'Geist',sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.brandhead img{height:clamp(80px,12vw,120px);width:auto;display:block;margin-bottom:24px}
+.brandhead .owner{margin-top:18px;font-size:14px;opacity:.8}
+
+/* ØLIVER'S · preto e branco */
+.olv{background:#000;color:#F7F7F7}
+.olv .brandhead h2{font:400 clamp(44px,8vw,92px)/.95 'Baskervville',serif;margin:10px 0 14px}
+.olv .brandhead h2 i{color:#bdb6ab}
+.olv-body{background:#F7F7F7;color:#000}
+.olv-body h2{font:400 clamp(30px,4.5vw,44px) 'Baskervville',serif}
+.olv-body .card{background:#fff;border:1px solid #000}
+.olv-body .card h4{font:400 24px 'Baskervville',serif}
+.olv-body .card .when{color:#603F2E}
+.olv-body .card.hl{background:#000;color:#F7F7F7}.olv-body .card.hl .when{color:#d9cbbd}
+.olv-body .tl .it{background:#fff;border:1px solid #000}
+.olv-body .tl .dt{font:400 19px 'Baskervville',serif}
+
+/* TEMAKERIA · manual de marca (fundo #1A1A1A, laranja #EA8C3F, queimado #BB3E12, Montserrat + Italiana) */
+.tmk{background:#1A1A1A;color:#fff;font-family:'Montserrat',sans-serif}
+.tmk .brandhead h2{font:400 clamp(46px,8.5vw,96px)/.95 'Italiana',serif;margin:10px 0 14px}
+.tmk .brandhead h2 b{font:800 .55em 'Montserrat',sans-serif;color:#EA8C3F;display:block;letter-spacing:-.01em}
+.tmk .brandhead .tag{color:#EA8C3F}
+.tmk h2{font:800 clamp(26px,4vw,38px) 'Montserrat',sans-serif;letter-spacing:-.01em}
+.tmk h2 em{font:400 1.15em 'Italiana',serif;color:#EA8C3F;font-style:normal}
+.tmk .card{background:#242424;border:1px solid #333}
+.tmk .card h4{font:800 19px 'Montserrat',sans-serif}
+.tmk .card .when{color:#EA8C3F}
+.tmk .card.hl{background:#EA8C3F;color:#1A1A1A;border-color:#EA8C3F}.tmk .card.hl .when{color:#1A1A1A}
+.tmk .tl .it{background:#242424;border-left:4px solid #EA8C3F}
+.tmk .tl .dt{color:#EA8C3F}
+.tmk .todo{color:#EA8C3F}
+.tmk .refs div{color:#EA8C3F}
+
+/* OGRO STEAKS · preto quente, vermelho como preenchimento, off-white, Anton + Archivo */
+.ogr{background:#141312;color:#EBE8E5;font-family:'Archivo',sans-serif}
+.ogr .brandhead h2{font:400 clamp(52px,10vw,120px)/.9 'Anton',sans-serif;text-transform:uppercase;margin:10px 0 14px;letter-spacing:.01em}
+.ogr .brandhead h2 span{background:#B22222;color:#fff;padding:0 .12em}
+.ogr .brandhead .tag{color:#C4A46C}
+.ogr .hand{font-family:'Permanent Marker',cursive;color:#C4A46C;font-size:22px}
+.ogr-body{background:#EBE8E5;color:#1A1A1A;font-family:'Archivo',sans-serif}
+.ogr-body h2{font:400 clamp(32px,5vw,52px) 'Anton',sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.ogr-body .card{background:#fff;border:2px solid #1A1A1A}
+.ogr-body .card h4{font:400 24px 'Anton',sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.ogr-body .card .when{color:#8B1A1A}
+.ogr-body .card.hl{background:#B22222;color:#fff;border-color:#B22222}.ogr-body .card.hl .when{color:#fff}
+.ogr-body .tl .it{background:#fff;border-left:6px solid #B22222}
+.ogr-body .tl .dt{font:400 20px 'Anton',sans-serif;color:#8B1A1A}
+.ogr-body .todo{color:#8B1A1A}
+
+/* rede */
+.rede{background:#000;color:#F7F7F7}
+.rede h2{font:400 clamp(30px,4.5vw,44px) 'Baskervville',serif}
+.rede .tl .it{border:1px solid #2a2a2a}
+.rede .tl .dt{font:400 19px 'Baskervville',serif}
+footer{background:#000;color:#8a847b;font-size:13px;padding-block:28px 40px;border-top:1px solid #222}
+</style>
+</head>
+<body>
+
+<nav class="nav"><div class="wrap">
+<a href="#inicio">Dezembro</a><a href="#olivers">Øliver's</a><a href="#temakeria">Temakeria</a><a href="#ogro">Ogro Steaks</a><a href="#rede">Grupo ROB</a>
+</div></nav>
+
+<!-- CAPA -->
+<header class="cover" id="inicio"><div class="wrap">
+<div class="logos"><img src="img/olivers.svg" alt="Øliver's"><img src="img/tmk-badge.png" alt="Temakeria Universitária"><img src="img/ogro.svg" alt="Ogro Steaks" class="ogr"></div>
+<div class="eyebrow">Marketing Grupo ROB · semanal do ROB · dezembro de 2026</div>
+<h1>Dezembro<br><i>das marcas.</i></h1>
+<p>A campanha do mês de cada marca: o nome, a narrativa que amarra tudo e as ações que penduram nela, com data.</p>
+<div class="facts">
+<div><b>01/12</b>Rabanada, SushiTone e Ogro Bells no cardápio</div>
+<div><b>04/12</b>Inauguração da Ogro São Gonçalo</div>
+<div><b>07/12</b>Natal com a Coca-Cola no delivery</div>
+<div><b>31/12</b>Réveillon Araruama</div>
+</div>
+</div></header>
+
+<!-- ================= ØLIVER'S ================= -->
+<section class="olv" id="olivers"><div class="wrap brandhead">
+<img src="img/olivers.svg" alt="Øliver's">
+<div class="tag">Øliver's Pizza · campanha de dezembro</div>
+<h2>[Nome da campanha]<br><i>de dezembro.</i></h2>
+<div class="todo" style="max-width:720px"><div class="k">Narrativa central · Duda</div><p>A mensagem que amarra o mês da Øliver's, em uma ou duas frases.</p></div>
+<div class="owner">Analista: Eduarda · revisão: Manu</div>
+</div></section>
+
+<div class="olv-body"><div class="wrap">
+<section class="sec"><h2>Arco narrativo</h2><p class="sub">Como a campanha começa, cresce e fecha no mês.</p>
+<div class="arc">
+<div class="card"><div class="when">Começa · 01 a 13/12</div><h4>[a preencher]</h4><p>Pizza de Rabanada no cardápio e Natal com a Coca-Cola entrando no delivery.</p></div>
+<div class="card"><div class="when">Cresce · 14 a 24/12</div><h4>[a preencher]</h4><p>Aniversários de Niterói e Copacabana, Christmas Ticket e pré-inauguração da Região Oceânica.</p></div>
+<div class="card"><div class="when">Fecha · 25 a 31/12</div><h4>[a preencher]</h4><p>Natal, Réveillon Araruama e a apresentação da Øliver's Sushi.</p></div>
+</div></section>
+
+<section class="sec"><h2>O que pendura na campanha</h2><p class="sub">Campanhas, ativações e estratégias do mês.</p>
+<div class="grid">
+<div class="card hl"><div class="when">Produto · desde 01/12</div><h4>Pizza de Rabanada</h4><ul><li>Rabanada, doce de leite e canela, até o fim de dezembro</li><li>Parceiros e influenciadores da Rabanada</li></ul></div>
+<div class="card hl"><div class="when">Parceiro · a partir de 07/12</div><h4>Natal com a Coca-Cola</h4><ul><li>Só delivery: iFood, 99Food e cardápio próprio</li><li>Combos de pizza salgada + Rabanada + Coca (lata ou PET 1,5L, Fanta ou Sprite)</li><li>Christmas Ticket em todo pedido de combo, com cupom pro próximo pedido</li><li>5 Mega Premiados por loja e garrafinhas pros primeiros pedidos</li></ul></div>
+<div class="card"><div class="when">Ação · 16 e 17/12</div><h4>Aniversários de loja</h4><ul><li>Niterói 3 anos: cupom exclusivo de 16 a 23/12 no delivery (e benefício no à la carte)</li><li>Copacabana 2 anos: cupom exclusivo de 17 a 23/12, só delivery</li><li>Top 3 clientes de cada unidade ganham uma Pizza de Rabanada</li></ul></div>
+<div class="card"><div class="when">Tráfego · até 07/12</div><h4>Zona Sul 360 · Copacabana</h4><ul><li>Mais verba e criativos novos</li><li>Influenciadores e comércio local (academias, escolas, universidades)</li><li>Cupom dos 2 anos de Copa</li></ul></div>
+<div class="card"><div class="when">Evento · a partir de 10/12</div><h4>Pré-inauguração Região Oceânica</h4><ul><li>Artes pra aprovação da franqueada até 10/12</li><li>Soft open 07/01 e inauguração do salão 08/01</li></ul></div>
+<div class="card"><div class="when">Evento · 31/12</div><h4>Réveillon Araruama</h4><ul><li>Reservas pelo Tagme</li><li>Apresentação da Øliver's Sushi: display de mesa com QR pra LP de cadastro</li></ul></div>
+<div class="todo"><div class="k">Cupom · Duda</div><p>Cupons do mês e onde cada um roda.</p></div>
+<div class="todo"><div class="k">Influenciadores · Duda</div><p>Quem, quando e pra qual ação.</p></div>
+<div class="todo"><div class="k">Extras · Duda</div><p>O que mais entra no mês.</p></div>
+</div></section>
+
+<section class="sec"><h2>Cronograma</h2><p class="sub">Dezembro da Øliver's, por data.</p>
+<div class="tl">
+<div class="it"><span class="dt">01/12</span><span>Pizza de Rabanada no ar</span></div>
+<div class="it"><span class="dt">05/12</span><span>Fim do Gatola da Cartola</span></div>
+<div class="it"><span class="dt">até 07/12</span><span>Zona Sul 360 em Copacabana no ar</span></div>
+<div class="it"><span class="dt">07/12</span><span>Natal com a Coca-Cola no delivery</span></div>
+<div class="it"><span class="dt">10/12</span><span>Começa a pré-inauguração da Região Oceânica</span></div>
+<div class="it"><span class="dt">16/12</span><span>Niterói 3 anos</span></div>
+<div class="it"><span class="dt">17/12</span><span>Copacabana 2 anos</span></div>
+<div class="it"><span class="dt">25/12</span><span>Natal · fim do Christmas Ticket</span></div>
+<div class="it"><span class="dt">31/12</span><span>Réveillon Araruama + Øliver's Sushi</span></div>
+</div></section>
+
+<section class="sec" style="padding-bottom:56px"><h2>Referências visuais</h2><p class="sub">Preto e off-white, Baskervville, papel amassado, fotos de gente e de pizza.</p>
+<div class="refs"><div>referência 1</div><div>referência 2</div><div>referência 3</div><div>referência 4</div></div></section>
+</div></div>
+
+<!-- ================= TEMAKERIA ================= -->
+<section class="tmk" id="temakeria"><div class="wrap brandhead">
+<img src="img/tmk-badge.png" alt="Temakeria Universitária">
+<div class="tag">Temakeria Universitária · campanha de dezembro</div>
+<h2><b>[Nome da campanha]</b>de dezembro</h2>
+<div class="todo" style="max-width:720px"><div class="k">Narrativa central · Emeric</div><p>A mensagem que amarra o mês da Temakeria, em uma ou duas frases.</p></div>
+<div class="owner">Analista: Emeric · revisão: Manu</div>
+</div>
+<div class="wrap">
+<section class="sec"><h2>Arco <em>narrativo</em></h2><p class="sub">Como a campanha começa, cresce e fecha no mês.</p>
+<div class="arc">
+<div class="card"><div class="when">Começa · 01 a 13/12</div><h4>[a preencher]</h4><p>SushiTone no cardápio e São Gonçalo aberta aos domingos.</p></div>
+<div class="card"><div class="when">Cresce · 14 a 24/12</div><h4>[a preencher]</h4><p>Verão e férias, "fuga da ceia": até no Natal a gente é viciado em temaki.</p></div>
+<div class="card"><div class="when">Fecha · 25 a 31/12</div><h4>[a preencher]</h4><p>Barcos pra casal e a virada do ano.</p></div>
+</div></section>
+
+<section class="sec"><h2>O que <em>pendura</em> na campanha</h2><p class="sub">Campanhas, ativações e estratégias do mês.</p>
+<div class="grid">
+<div class="card hl"><div class="when">Produto · desde 01/12</div><h4>SushiTone</h4><ul><li>O produto de Natal da Temakeria, até o fim de dezembro</li><li>Entrando também no cardápio de São Gonçalo</li></ul></div>
+<div class="card"><div class="when">Ação · a partir de 06/12</div><h4>São Gonçalo aos domingos</h4><ul><li>Google, iFood, 99 e cardápio atualizados</li><li>Post nas redes</li></ul></div>
+<div class="card"><div class="when">Narrativa · dezembro</div><h4>Verão, férias e fuga da ceia</h4><ul><li>Fim do ano letivo e produtos mais frescos, com camarão</li><li>"Até no Natal a gente é viciado em temaki"</li></ul></div>
+<div class="card"><div class="when">Produto · dezembro</div><h4>Barcos pra casal</h4><ul><li>Combinado de 40 a 50 peças pra dividir</li></ul></div>
+<div class="card"><div class="when">Tráfego · dezembro</div><h4>Araruama</h4><ul><li>Os criativos que mais venderam na Black viram base de dezembro e janeiro</li></ul></div>
+<div class="todo"><div class="k">Cupom · Emeric</div><p>Cupons do mês e onde cada um roda.</p></div>
+<div class="todo"><div class="k">Influenciadores · Emeric</div><p>Quem, quando e pra qual ação.</p></div>
+<div class="todo"><div class="k">Extras · Emeric</div><p>O que mais entra no mês.</p></div>
+</div></section>
+
+<section class="sec"><h2><em>Cronograma</em></h2><p class="sub">Dezembro da Temakeria, por data.</p>
+<div class="tl">
+<div class="it"><span class="dt">01/12</span><span>SushiTone no ar</span></div>
+<div class="it"><span class="dt">06/12</span><span>São Gonçalo abre aos domingos</span></div>
+<div class="it"><span class="dt">até 11/12</span><span>Calendário de dezembro agendado</span></div>
+<div class="it"><span class="dt">24 e 31/12</span><span>Lojas fechadas · 25/12 e 01/01 a confirmar</span></div>
+</div></section>
+
+<section class="sec" style="padding-bottom:56px"><h2>Referências <em>visuais</em></h2><p class="sub">Manual de marca v2: selo da franquia, fundo grafite, laranja como acento, Montserrat e Italiana.</p>
+<div class="refs"><div>referência 1</div><div>referência 2</div><div>referência 3</div><div>referência 4</div></div></section>
+</div></section>
+
+<!-- ================= OGRO ================= -->
+<section class="ogr" id="ogro"><div class="wrap brandhead">
+<img src="img/ogro.svg" alt="Ogro Steaks" style="height:clamp(40px,6vw,64px)">
+<div class="tag">Ogro Steaks · campanha de dezembro</div>
+<h2><span>[Nome da</span><br>campanha]</h2>
+<div class="hand">a árvore que amarra todas as bolinhas</div>
+<div class="todo" style="max-width:720px;margin-top:18px;color:#C4A46C"><div class="k">Narrativa central · Victor</div><p>A mensagem que amarra o mês da Ogro, em uma ou duas frases.</p></div>
+<div class="owner">Analista: Victor · revisão: Manu</div>
+</div></section>
+
+<div class="ogr-body"><div class="wrap">
+<section class="sec"><h2>Arco narrativo</h2><p class="sub">Como a campanha começa, cresce e fecha no mês.</p>
+<div class="arc">
+<div class="card"><div class="when">Começa · 01 a 06/12</div><h4>[a preencher]</h4><p>Ogro Bells no cardápio e inauguração da Ogro São Gonçalo.</p></div>
+<div class="card"><div class="when">Cresce · 07 a 24/12</div><h4>[a preencher]</h4><p>Tráfego pós-inauguração, Zona Sul e parceria com a Farm Frites.</p></div>
+<div class="card"><div class="when">Fecha · 25 a 31/12</div><h4>[a preencher]</h4><p>Natal e virada nos quadros fixos da Ogro.</p></div>
+</div></section>
+
+<section class="sec"><h2>O que pendura na campanha</h2><p class="sub">Campanhas, ativações e estratégias do mês.</p>
+<div class="grid">
+<div class="card hl"><div class="when">Produto · desde 01/12</div><h4>Ogro Bells</h4><ul><li>O burger de Natal da Ogro, até o fim de dezembro</li><li>Banner nas 14 lojas do cardápio digital</li></ul></div>
+<div class="card hl"><div class="when">Evento · 04/12</div><h4>Ogro São Gonçalo</h4><ul><li>Parceiros e influenciadores a partir de 03/12</li><li>Giveaway sorteado no dia da inauguração</li><li>Panfleto também nos pedidos da Øliver's e da Temakeria</li></ul></div>
+<div class="card"><div class="when">Tráfego · 04 a 17/12</div><h4>Pós-inauguração</h4><ul><li>Tráfego pra LP e pro cardápio digital de SG</li><li>Meta Ads nas unidades abaixo da meta</li></ul></div>
+<div class="card"><div class="when">Tráfego · até 07/12</div><h4>Zona Sul 360 · Copacabana</h4><ul><li>Junto com a Øliver's: verba, criativos novos e influenciadores</li></ul></div>
+<div class="card"><div class="when">Parceiro · a definir</div><h4>Farm Frites</h4><ul><li>Parceria pra bancar e vestir a campanha do mês</li><li>Budget de contrato a confirmar com o Mathias</li></ul></div>
+<div class="card"><div class="when">Conteúdo · 2ª semana</div><h4>Gravação com Jimmy e Igor</h4><ul><li>Cobre dezembro e janeiro</li><li>Especial de Natal do "Já deu por hoje"</li></ul></div>
+<div class="todo"><div class="k">Cupom · Victor</div><p>Cupons do mês e onde cada um roda.</p></div>
+<div class="todo"><div class="k">Influenciadores · Victor</div><p>Quem, quando e pra qual ação.</p></div>
+<div class="todo"><div class="k">Extras · Victor</div><p>O que mais entra no mês.</p></div>
+</div></section>
+
+<section class="sec"><h2>Cronograma</h2><p class="sub">Dezembro da Ogro, por data.</p>
+<div class="tl">
+<div class="it"><span class="dt">01/12</span><span>Ogro Bells no ar</span></div>
+<div class="it"><span class="dt">03/12</span><span>Parceiros e influs de SG recebem</span></div>
+<div class="it"><span class="dt">04/12</span><span>Inauguração da Ogro São Gonçalo</span></div>
+<div class="it"><span class="dt">04 a 17/12</span><span>Tráfego pós-inauguração</span></div>
+<div class="it"><span class="dt">até 07/12</span><span>Zona Sul 360 em Copacabana</span></div>
+<div class="it"><span class="dt">2ª semana</span><span>Gravação com Jimmy e Igor</span></div>
+</div></section>
+
+<section class="sec" style="padding-bottom:56px"><h2>Referências visuais</h2><p class="sub">Preto quente, vermelho como preenchimento, off-white e kraft. Foto quente, imperfeição controlada, nada de gradiente.</p>
+<div class="refs" style="color:#8B1A1A"><div>referência 1</div><div>referência 2</div><div>referência 3</div><div>referência 4</div></div></section>
+</div></div>
+
+<!-- ================= REDE ================= -->
+<section class="rede" id="rede"><div class="wrap sec" style="padding-bottom:56px">
+<h2>Grupo ROB · rotina com a rede</h2><p class="sub">O que vale pras três marcas.</p>
+<div class="tl">
+<div class="it"><span class="dt">08/12</span><span>Calendário de dezembro pra rede, uma página por marca e canal</span></div>
+<div class="it"><span class="dt">toda segunda</span><span>Investido por unidade e por canal pro João</span></div>
+<div class="it"><span class="dt">09 a 20/12</span><span>Manual do marketing pro cérebro do grupo</span></div>
+<div class="it"><span class="dt">até 21/12</span><span>Tudo de marketing entregue e agendado</span></div>
+<div class="it"><span class="dt">20 a 23/12</span><span>Planejamento de janeiro pra rede</span></div>
+<div class="it"><span class="dt">até 08/01</span><span>Fechamento de dezembro pra rede</span></div>
+</div>
+</div></section>
+
+<footer><div class="wrap">Marketing Grupo ROB · dezembro de 2026 · estrutura em construção: os campos entre colchetes e as caixas tracejadas são preenchidos pelos analistas até sex 04/12.</div></footer>
+</body>
+</html>
